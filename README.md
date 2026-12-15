@@ -25,7 +25,7 @@
 
 ---
 
-<h2 align="center">Today's 8K Maze</h2>
+<h4 align="center">Today's 8K Maze</h4>
 
 <a href="https://github.com/Qeya/labyrinth-8k">
   <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest.svg" alt="Today's 8K Maze Wallpaper" width="100%" />
