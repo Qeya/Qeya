@@ -25,7 +25,7 @@
 
 ---
 
-**Today's 8K Maze** <sub>· auto-generated daily by <a href="https://github.com/vowi">@vowi</a></sub>
+**Today's 8K Maze** <sub>
 
 <a href="https://github.com/Qeya/labyrinth-8k">
   <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest.svg" alt="Today's 8K Maze Wallpaper" width="100%" />
@@ -41,12 +41,3 @@
 </a>
 
 </details>
-
-<br />
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript_/_Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-</p>
