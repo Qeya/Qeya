@@ -1,8 +1,21 @@
-<p align="center">
-  <img src="./wallpaper.gif" alt="Animated Banner" width="100%" />
-</p>
+<a href="https://github.com/Qeya/labyrinth-8k">
+  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest.svg" alt="Today's Maze Wallpaper" width="100%" />
+</a>
 
-<h3 align="center">Rehan Bharwani</h3>
+<details>
+<summary>Can you solve today's maze? Click to reveal path</summary>
+<a href="https://github.com/Qeya/labyrinth-8k">
+  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest_solution.svg" alt="Today's Maze Solution" width="100%" />
+</a>
+</details>
+
+---
+
+<div align="center">
+  
+# Rehan Bharwani
+
+</div>
 
 <p align="center">
   Software developer building end-to-end automation systems, local media pipelines, and developer tooling.
@@ -22,22 +35,3 @@
 - **[yt-music-manager](https://github.com/Qeya/yt-music-manager)** — Local Python & FFmpeg pipeline combining a Markov AABA music composer, parallel FluidSynth (~100x faster than MusicGen on 8 GB RAM), Vision/OCR thumbnail gates, 9:16 Shorts, and YouTube API uploads.
 - **[humanize-comments](https://github.com/Qeya/humanize-comments)** — Zero-dependency Node.js CLI & coding-agent skill stripping robotic AI comments across 17+ languages with strict code-integrity verification and git hooks.
 - **[rehan.lol](https://github.com/Qeya/rehan)** — Personal portfolio, developer logs, and automated ReportLab resume pipeline.
-
----
-
-<h4 align="center">Today's 8K Maze</h4>
-
-<a href="https://github.com/Qeya/labyrinth-8k">
-  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest.svg" alt="Today's 8K Maze Wallpaper" width="100%" />
-</a>
-
-<details>
-<summary>Reveal Today's Solution</summary>
-
-<br />
-
-<a href="https://github.com/Qeya/labyrinth-8k">
-  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest_solution.svg" alt="Today's 8K Maze Solution" width="100%" />
-</a>
-
-</details>
