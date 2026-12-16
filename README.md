@@ -1,11 +1,11 @@
 <a href="https://github.com/Qeya/labyrinth-8k">
-  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest.svg" alt="Today's Maze Wallpaper" width="100%" />
+  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest_color.svg" alt="Today's Maze Wallpaper" width="100%" />
 </a>
 
 <details>
 <summary>Can you solve today's maze? Click to reveal path</summary>
 <a href="https://github.com/Qeya/labyrinth-8k">
-  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest_solution.svg" alt="Today's Maze Solution" width="100%" />
+  <img src="https://raw.githubusercontent.com/Qeya/labyrinth-8k/main/daily/latest_color_solution.svg" alt="Today's Maze Solution" width="100%" />
 </a>
 </details>
 
